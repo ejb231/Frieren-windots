@@ -1,0 +1,7 @@
+Frieren for Windows 11
+
+1. Put this folder somewhere it can stay, such as Documents.
+2. Double-click Install.cmd, pick a wallpaper and press Install.
+3. Install the 4 Windhawk mods it lists, press Load settings, then restart.
+
+Double-click Install.cmd again to repair or remove it.

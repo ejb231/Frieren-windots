@@ -1,0 +1,463 @@
+{
+  "mod": "windows-11-start-menu-styler",
+  "version": "1.8",
+  "enabled": true,
+  "settings": [
+    {
+      "name": "disableNewStartMenuLayout",
+      "kind": "String",
+      "value": ""
+    },
+    {
+      "name": "theme",
+      "kind": "String",
+      "value": ""
+    },
+    {
+      "name": "webContentCustomJs",
+      "kind": "String",
+      "value": ""
+    },
+    {
+      "name": "styleConstants[0]",
+      "kind": "String",
+      "value": "Alt=<AcrylicBrush TintColor=\"#FEEDF3\" TintOpacity=\"0.85\" TintLuminosityOpacity=\"0.9\" FallbackColor=\"#FEEDF3\" />"
+    },
+    {
+      "name": "styleConstants[1]",
+      "kind": "String",
+      "value": "Accent=<SolidColorBrush Color=\"#D9688E\" />"
+    },
+    {
+      "name": "styleConstants[2]",
+      "kind": "String",
+      "value": "Panel=<SolidColorBrush Color=\"#FEEDF3\" />"
+    },
+    {
+      "name": "styleConstants[3]",
+      "kind": "String",
+      "value": "Hover=<SolidColorBrush Color=\"#F8DBE5\" />"
+    },
+    {
+      "name": "styleConstants[4]",
+      "kind": "String",
+      "value": "Line=<SolidColorBrush Color=\"#F3CDDA\" />"
+    },
+    {
+      "name": "controlStyles[0].target",
+      "kind": "String",
+      "value": "MenuFlyoutPresenter"
+    },
+    {
+      "name": "controlStyles[0].styles[0]",
+      "kind": "String",
+      "value": "Background:=$Panel"
+    },
+    {
+      "name": "controlStyles[0].styles[1]",
+      "kind": "String",
+      "value": "BorderBrush:=$Line"
+    },
+    {
+      "name": "controlStyles[0].styles[2]",
+      "kind": "String",
+      "value": "Shadow:="
+    },
+    {
+      "name": "controlStyles[1].target",
+      "kind": "String",
+      "value": "ToolTip > ContentPresenter#LayoutRoot"
+    },
+    {
+      "name": "controlStyles[1].styles[0]",
+      "kind": "String",
+      "value": "Background:=$Panel"
+    },
+    {
+      "name": "controlStyles[1].styles[1]",
+      "kind": "String",
+      "value": "BorderBrush:=$Line"
+    },
+    {
+      "name": "controlStyles[1].styles[2]",
+      "kind": "String",
+      "value": "Shadow:="
+    },
+    {
+      "name": "controlStyles[2].target",
+      "kind": "String",
+      "value": "Border#AcrylicBorder"
+    },
+    {
+      "name": "controlStyles[2].styles[0]",
+      "kind": "String",
+      "value": "Background:=$Alt"
+    },
+    {
+      "name": "controlStyles[2].styles[1]",
+      "kind": "String",
+      "value": "BorderBrush=Transparent"
+    },
+    {
+      "name": "controlStyles[2].styles[2]",
+      "kind": "String",
+      "value": "CornerRadius=20"
+    },
+    {
+      "name": "controlStyles[3].target",
+      "kind": "String",
+      "value": "Border#AcrylicOverlay"
+    },
+    {
+      "name": "controlStyles[3].styles[0]",
+      "kind": "String",
+      "value": "Visibility=Collapsed"
+    },
+    {
+      "name": "controlStyles[4].target",
+      "kind": "String",
+      "value": "Border#DropShadow"
+    },
+    {
+      "name": "controlStyles[4].styles[0]",
+      "kind": "String",
+      "value": "Visibility=Collapsed"
+    },
+    {
+      "name": "controlStyles[5].target",
+      "kind": "String",
+      "value": "Border#RootGridDropShadow"
+    },
+    {
+      "name": "controlStyles[5].styles[0]",
+      "kind": "String",
+      "value": "Visibility=Collapsed"
+    },
+    {
+      "name": "controlStyles[6].target",
+      "kind": "String",
+      "value": "Border#RightCompanionDropShadow"
+    },
+    {
+      "name": "controlStyles[6].styles[0]",
+      "kind": "String",
+      "value": "Visibility=Collapsed"
+    },
+    {
+      "name": "controlStyles[7].target",
+      "kind": "String",
+      "value": "Border#BorderElement"
+    },
+    {
+      "name": "controlStyles[7].styles[0]",
+      "kind": "String",
+      "value": "Opacity=0"
+    },
+    {
+      "name": "controlStyles[8].target",
+      "kind": "String",
+      "value": "StartDocked.SearchBoxToggleButton#StartMenuSearchBox > Grid"
+    },
+    {
+      "name": "controlStyles[8].styles[0]",
+      "kind": "String",
+      "value": "Background:=$Panel"
+    },
+    {
+      "name": "controlStyles[8].styles[1]",
+      "kind": "String",
+      "value": "BorderBrush:=$Line"
+    },
+    {
+      "name": "controlStyles[8].styles[2]",
+      "kind": "String",
+      "value": "BorderThickness=2"
+    },
+    {
+      "name": "controlStyles[8].styles[3]",
+      "kind": "String",
+      "value": "CornerRadius=18"
+    },
+    {
+      "name": "controlStyles[9].target",
+      "kind": "String",
+      "value": "Border#ContentBorder@CommonStates > Grid#DroppedFlickerWorkaroundWrapper > Border#BackgroundBorder"
+    },
+    {
+      "name": "controlStyles[9].styles[0]",
+      "kind": "String",
+      "value": "Background@Normal=Transparent"
+    },
+    {
+      "name": "controlStyles[9].styles[1]",
+      "kind": "String",
+      "value": "Background@PointerOver:=$Hover"
+    },
+    {
+      "name": "controlStyles[9].styles[2]",
+      "kind": "String",
+      "value": "Background@Pressed:=$Line"
+    },
+    {
+      "name": "controlStyles[9].styles[3]",
+      "kind": "String",
+      "value": "BorderBrush=Transparent"
+    },
+    {
+      "name": "controlStyles[9].styles[4]",
+      "kind": "String",
+      "value": "CornerRadius=12"
+    },
+    {
+      "name": "controlStyles[10].target",
+      "kind": "String",
+      "value": "Border#FolderPlate"
+    },
+    {
+      "name": "controlStyles[10].styles[0]",
+      "kind": "String",
+      "value": "Background:=$Hover"
+    },
+    {
+      "name": "controlStyles[10].styles[1]",
+      "kind": "String",
+      "value": "BorderBrush=Transparent"
+    },
+    {
+      "name": "controlStyles[11].target",
+      "kind": "String",
+      "value": "Grid#Root > Border"
+    },
+    {
+      "name": "controlStyles[11].styles[0]",
+      "kind": "String",
+      "value": "Background:=$Panel"
+    },
+    {
+      "name": "controlStyles[11].styles[1]",
+      "kind": "String",
+      "value": "BorderBrush:=$Line"
+    },
+    {
+      "name": "controlStyles[11].styles[2]",
+      "kind": "String",
+      "value": "CornerRadius=20"
+    },
+    {
+      "name": "controlStyles[12].target",
+      "kind": "String",
+      "value": "StartDocked.NavigationPaneButton#PowerButton > Grid > ContentPresenter > Grid > FontIcon"
+    },
+    {
+      "name": "controlStyles[12].styles[0]",
+      "kind": "String",
+      "value": "Foreground:=$Accent"
+    },
+    {
+      "name": "controlStyles[13].target",
+      "kind": "String",
+      "value": "Border#BackgroundBorder"
+    },
+    {
+      "name": "controlStyles[13].styles[0]",
+      "kind": "String",
+      "value": "CornerRadius=12"
+    },
+    {
+      "name": "controlStyles[14].target",
+      "kind": "String",
+      "value": "Button#ShowAllAppsButton > ContentPresenter"
+    },
+    {
+      "name": "controlStyles[14].styles[0]",
+      "kind": "String",
+      "value": "Background:=$Hover"
+    },
+    {
+      "name": "controlStyles[14].styles[1]",
+      "kind": "String",
+      "value": "BorderBrush=Transparent"
+    },
+    {
+      "name": "controlStyles[15].target",
+      "kind": "String",
+      "value": "Button#CloseAllAppsButton > ContentPresenter"
+    },
+    {
+      "name": "controlStyles[15].styles[0]",
+      "kind": "String",
+      "value": "Background:=$Hover"
+    },
+    {
+      "name": "controlStyles[15].styles[1]",
+      "kind": "String",
+      "value": "BorderBrush=Transparent"
+    },
+    {
+      "name": "controlStyles[16].target",
+      "kind": "String",
+      "value": "Border#BorderBackground"
+    },
+    {
+      "name": "controlStyles[16].styles[0]",
+      "kind": "String",
+      "value": "CornerRadius=12"
+    },
+    {
+      "name": "controlStyles[17].target",
+      "kind": "String",
+      "value": "Border#AppBorder"
+    },
+    {
+      "name": "controlStyles[17].styles[0]",
+      "kind": "String",
+      "value": "Background:=$Alt"
+    },
+    {
+      "name": "controlStyles[17].styles[1]",
+      "kind": "String",
+      "value": "BorderBrush=Transparent"
+    },
+    {
+      "name": "controlStyles[17].styles[2]",
+      "kind": "String",
+      "value": "CornerRadius=20"
+    },
+    {
+      "name": "controlStyles[18].target",
+      "kind": "String",
+      "value": "Border#LayerBorder"
+    },
+    {
+      "name": "controlStyles[18].styles[0]",
+      "kind": "String",
+      "value": "Visibility=Collapsed"
+    },
+    {
+      "name": "controlStyles[19].target",
+      "kind": "String",
+      "value": "Border#dropshadow"
+    },
+    {
+      "name": "controlStyles[19].styles[0]",
+      "kind": "String",
+      "value": "Visibility=Collapsed"
+    },
+    {
+      "name": "controlStyles[20].target",
+      "kind": "String",
+      "value": "Border#TaskbarSearchBackground"
+    },
+    {
+      "name": "controlStyles[20].styles[0]",
+      "kind": "String",
+      "value": "Background=Transparent"
+    },
+    {
+      "name": "controlStyles[20].styles[1]",
+      "kind": "String",
+      "value": "BorderBrush=Transparent"
+    },
+    {
+      "name": "controlStyles[21].target",
+      "kind": "String",
+      "value": "Cortana.UI.Views.RichSearchBoxControl#SearchBoxControl > Grid#RootGrid"
+    },
+    {
+      "name": "controlStyles[21].styles[0]",
+      "kind": "String",
+      "value": "Background:=$Panel"
+    },
+    {
+      "name": "controlStyles[21].styles[1]",
+      "kind": "String",
+      "value": "BorderBrush:=$Line"
+    },
+    {
+      "name": "controlStyles[21].styles[2]",
+      "kind": "String",
+      "value": "BorderThickness=2"
+    },
+    {
+      "name": "controlStyles[21].styles[3]",
+      "kind": "String",
+      "value": "CornerRadius=18"
+    },
+    {
+      "name": "webContentStyles[0].target",
+      "kind": "String",
+      "value": ".previewContainer"
+    },
+    {
+      "name": "webContentStyles[0].styles[0]",
+      "kind": "String",
+      "value": "border-radius: 20px !important"
+    },
+    {
+      "name": "webContentStyles[1].target",
+      "kind": "String",
+      "value": ".scope-with-background .scope-tile--selected .scope-tile__title"
+    },
+    {
+      "name": "webContentStyles[1].styles[0]",
+      "kind": "String",
+      "value": "background: #D9688E !important"
+    },
+    {
+      "name": "webContentStyles[1].styles[1]",
+      "kind": "String",
+      "value": "color: white !important"
+    },
+    {
+      "name": "webContentStyles[2].target",
+      "kind": "String",
+      "value": ".scope-tile > div"
+    },
+    {
+      "name": "webContentStyles[2].styles[0]",
+      "kind": "String",
+      "value": "background-color: transparent !important"
+    },
+    {
+      "name": "webContentStyles[3].target",
+      "kind": "String",
+      "value": ".lightTheme #menuContainer"
+    },
+    {
+      "name": "webContentStyles[3].styles[0]",
+      "kind": "String",
+      "value": "background: #FEEDF3 !important"
+    },
+    {
+      "name": "webContentStyles[3].styles[1]",
+      "kind": "String",
+      "value": "border: 1px solid #F3CDDA"
+    },
+    {
+      "name": "webContentStyles[3].styles[2]",
+      "kind": "String",
+      "value": "border-radius: 20px !important"
+    },
+    {
+      "name": "webContentStyles[3].styles[3]",
+      "kind": "String",
+      "value": "box-shadow: none"
+    },
+    {
+      "name": "webContentStyles[4].target",
+      "kind": "String",
+      "value": "#root:not(.fileExplorer) .contextMenu"
+    },
+    {
+      "name": "webContentStyles[4].styles[0]",
+      "kind": "String",
+      "value": "background: #FEEDF3 !important"
+    },
+    {
+      "name": "webContentStyles[4].styles[1]",
+      "kind": "String",
+      "value": "border-radius: 20px !important"
+    }
+  ],
+  "label": "Windows 11 Start Menu Styler"
+}

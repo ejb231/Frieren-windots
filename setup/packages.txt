@@ -1,0 +1,6 @@
+# winget ids, with a version where the theme needs that one
+DEVCOM.JetBrainsMonoNerdFont
+AmN.yasb 2.1.0
+Flow-Launcher.Flow-Launcher
+voidtools.Everything
+RamenSoftware.Windhawk

@@ -1,0 +1,38 @@
+{
+  "mod": "custom-corner-radius",
+  "label": "Custom Window Corner Radius",
+  "version": "1.4",
+  "include": "dwm.exe",
+  "settings": [
+    {
+      "name": "radius",
+      "kind": "DWord",
+      "value": 8
+    },
+    {
+      "name": "perCornerRadius",
+      "kind": "String",
+      "value": ""
+    },
+    {
+      "name": "smallRadius",
+      "kind": "DWord",
+      "value": 4
+    },
+    {
+      "name": "tooltipRadius",
+      "kind": "DWord",
+      "value": -1
+    },
+    {
+      "name": "roundMaximizedAndSnapped",
+      "kind": "String",
+      "value": "snappedAndMaximized"
+    },
+    {
+      "name": "excludedPrograms[0]",
+      "kind": "String",
+      "value": ""
+    }
+  ]
+}

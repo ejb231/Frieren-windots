@@ -1,0 +1,37 @@
+{
+  "mod": "maximized-window-margins",
+  "label": "Maximized Window Margins",
+  "version": "1.1",
+  "settings": [
+    {
+      "name": "top",
+      "kind": "DWord",
+      "value": 8
+    },
+    {
+      "name": "bottom",
+      "kind": "DWord",
+      "value": 10
+    },
+    {
+      "name": "left",
+      "kind": "DWord",
+      "value": 10
+    },
+    {
+      "name": "right",
+      "kind": "DWord",
+      "value": 10
+    },
+    {
+      "name": "snapGap",
+      "kind": "DWord",
+      "value": 10
+    },
+    {
+      "name": "monitors",
+      "kind": "String",
+      "value": "all"
+    }
+  ]
+}
