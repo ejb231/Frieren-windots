@@ -1,6 +1,6 @@
 <h1 align="center">Frieren-windots</h1>
 
-<p align="center">pastel pink Frieren theme for normal Windows 11, no tiling window manager</p>
+<p align="center">pastel pink Frieren theme for Windows 11</p>
 
 ![pink bar on top of the Frieren wallpaper](assets/desktop.webp)
 
